@@ -1,0 +1,143 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "groovelint",
+        "description": "Connects Home Assistant to a running groovelint.",
+        "data": {
+          "url": "Address",
+          "api_key": "API key",
+          "verify_ssl": "Check certificate"
+        },
+        "data_description": {
+          "url": "Where you open groovelint in the browser, for example http://192.168.1.10:3230.",
+          "api_key": "Only needed if groovelint has a password. Create one in groovelint under Settings → API with the right \"Start tasks\". With the right \"Read\", the buttons do not work.",
+          "verify_ssl": "Only matters for addresses with https. Turn it off for a self-signed certificate."
+        }
+      },
+      "hassio_confirm": {
+        "title": "groovelint",
+        "description": "Do you want to connect Home Assistant to groovelint, which runs as the app {app}?",
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "Only needed if groovelint has a password. Create one in groovelint under Settings → API with the right \"Start tasks\". With the right \"Read\", the buttons do not work."
+        }
+      },
+      "reauth_confirm": {
+        "title": "New key needed",
+        "description": "groovelint no longer accepts the key, or has a password now.",
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "Only needed if groovelint has a password. Create one in groovelint under Settings → API with the right \"Start tasks\". With the right \"Read\", the buttons do not work."
+        }
+      },
+      "reconfigure": {
+        "title": "Change connection",
+        "data": {
+          "url": "Address",
+          "api_key": "API key",
+          "verify_ssl": "Check certificate"
+        },
+        "data_description": {
+          "url": "Where you open groovelint in the browser, for example http://192.168.1.10:3230.",
+          "api_key": "Only needed if groovelint has a password. Create one in groovelint under Settings → API with the right \"Start tasks\". With the right \"Read\", the buttons do not work.",
+          "verify_ssl": "Only matters for addresses with https. Turn it off for a self-signed certificate."
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "This is not a valid address.",
+      "cannot_connect": "groovelint can't be reached at this address.",
+      "key_missing": "groovelint has a password. Enter a key.",
+      "key_unknown": "groovelint does not know this key.",
+      "name_refused": "groovelint does not allow this name without a password. Use its IP address, or add the name to GROOVELINT_HOSTS.",
+      "api_switched_off": "The API is switched off in groovelint. Turn it on under Settings → Features.",
+      "not_groovelint": "Something else answers at this address, not groovelint. If there is a login in front of it, use an address without one."
+    },
+    "abort": {
+      "already_configured": "This groovelint is already set up.",
+      "reauth_successful": "The new key works.",
+      "reconfigure_successful": "The connection was changed."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "busy": {
+        "name": "Busy",
+        "state": {
+          "on": "Yes",
+          "off": "No"
+        }
+      },
+      "errors": {
+        "name": "Errors"
+      }
+    },
+    "button": {
+      "scan": {
+        "name": "Scan now"
+      },
+      "backup": {
+        "name": "Back up now"
+      }
+    },
+    "sensor": {
+      "problems": {
+        "name": "Problems",
+        "unit_of_measurement": "problems"
+      },
+      "albums_with_problems": {
+        "name": "Albums with problems",
+        "unit_of_measurement": "albums"
+      },
+      "previews": {
+        "name": "Waiting previews",
+        "unit_of_measurement": "previews"
+      },
+      "tracks": {
+        "name": "Tracks",
+        "unit_of_measurement": "tracks"
+      },
+      "albums": {
+        "name": "Albums",
+        "unit_of_measurement": "albums"
+      },
+      "progress": {
+        "name": "Progress"
+      },
+      "artists": {
+        "name": "Artists",
+        "unit_of_measurement": "artists"
+      },
+      "genres": {
+        "name": "Genres",
+        "unit_of_measurement": "genres"
+      },
+      "size": {
+        "name": "Size"
+      },
+      "duration": {
+        "name": "Playing time"
+      },
+      "rule": {
+        "name": "Rule {rule}",
+        "unit_of_measurement": "problems"
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "Could not get data from groovelint: {error}"
+    },
+    "key_refused": {
+      "message": "groovelint refuses the key."
+    },
+    "not_started": {
+      "message": "groovelint did not start it: {error}"
+    }
+  }
+}

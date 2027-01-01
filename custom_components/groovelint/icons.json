@@ -1,0 +1,61 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "errors": {
+        "default": "mdi:check-circle-outline",
+        "state": {
+          "on": "mdi:alert-circle-outline"
+        }
+      },
+      "busy": {
+        "default": "mdi:sleep",
+        "state": {
+          "on": "mdi:cog-sync-outline"
+        }
+      }
+    },
+    "button": {
+      "scan": {
+        "default": "mdi:magnify-scan"
+      },
+      "backup": {
+        "default": "mdi:content-save-outline"
+      }
+    },
+    "sensor": {
+      "problems": {
+        "default": "mdi:alert-outline"
+      },
+      "albums_with_problems": {
+        "default": "mdi:album"
+      },
+      "previews": {
+        "default": "mdi:eye-check-outline"
+      },
+      "tracks": {
+        "default": "mdi:music-note"
+      },
+      "albums": {
+        "default": "mdi:album"
+      },
+      "progress": {
+        "default": "mdi:progress-clock"
+      },
+      "artists": {
+        "default": "mdi:account-music"
+      },
+      "genres": {
+        "default": "mdi:tag-multiple-outline"
+      },
+      "size": {
+        "default": "mdi:harddisk"
+      },
+      "duration": {
+        "default": "mdi:timer-outline"
+      },
+      "rule": {
+        "default": "mdi:format-list-checks"
+      }
+    }
+  }
+}
