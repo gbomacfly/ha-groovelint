@@ -11,6 +11,11 @@ Diese Integration bringt [groovelint](https://github.com/gbomacfly/groovelint) n
 
 ![Die Integration in Home Assistant](assets/integration-de.png)
 
+> [!WARNING]
+> **Komplett „vibe-gecoded“.** Code, Tests und Texte stammen hier von einer KI
+> (Claude, Anthropic). **Kein Mensch hat den Code Zeile für Zeile geprüft.** Nutzung auf
+> eigene Gefahr, siehe [LICENSE](LICENSE).
+
 ## Voraussetzungen
 
 - Home Assistant 2026.10 oder neuer
